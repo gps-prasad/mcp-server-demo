@@ -29,7 +29,7 @@ A demonstration project showcasing MCP server capabilities with weather, restaur
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/gps-prasad/mcp-server-demo.git
    cd mcp-server-demo
    ```
 
