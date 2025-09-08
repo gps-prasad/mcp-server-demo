@@ -65,3 +65,50 @@ uv run mcp dev servicenow.py
 - weather_server.py: Dedicated weather service
 - restaurant_table_reservation_server.py: Restaurant booking service
 - servicenow.py: ServiceNow company dummy details
+
+## Add the below JSON to the mcp.config on VS code to run the servers using GitHub copilot
+```bash
+{
+	"servers": {
+		      "wether": {
+        "command": "C:/Users/<UserName>/.local/bin/uv.exe",
+        "args": [
+          "run",
+          "--with",
+          "mcp",
+          "mcp",
+          "run",
+          "<project_root>/mcp-server-demo/server.py"
+        ],
+        "env": {
+        }
+      },
+      "servicenow": {
+        "command": "C:/Users/<UserName>/.local/bin/uv.exe",
+        "args": [
+          "run",
+          "--with",
+          "mcp",
+          "mcp",
+          "run",
+          "<project_root>/mcp-server-demo/servicenow.py"
+        ],
+        "env": {
+        }
+      },
+      "restaurant": {
+        "command": "C:/Users/<UserName>/.local/bin/uv.exe",
+        "args": [
+          "run",
+          "--with",
+          "mcp",
+          "mcp",
+          "run",
+          "<project_root>/mcp-server-demo/restaurant_table_reservation_server.py"
+        ],
+        "env": {
+        }
+      }
+	}
+}
+```
