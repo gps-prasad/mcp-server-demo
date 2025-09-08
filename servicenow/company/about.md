@@ -1,0 +1,7 @@
+# About ServiceNow
+
+ServiceNow was founded in 2004 by Fred Luddy with the vision of transforming the way work flows in organizations through cloud-based solutions. Originally focused on IT service management (ITSM), the company introduced its flagship platform that enabled businesses to digitize and automate routine workflows, reducing manual tasks and improving operational efficiency.
+
+Over the years, ServiceNow rapidly expanded its offerings beyond ITSM into enterprise-wide workflow automation, including IT operations management (ITOM), HR service delivery, customer service management, and security operations. Its Now Platform became the backbone for organizations seeking to streamline processes, enhance employee experiences, and drive digital transformation at scale.
+
+ServiceNow’s growth trajectory has been remarkable. By 2024, the company employs over 25,000 people globally, serving more than 7,000 enterprise customers across industries such as healthcare, finance, government, and technology. With headquarters in Santa Clara, California, and offices spanning the Americas, Europe, and Asia-Pacific, ServiceNow continues to innovate with AI-driven workflow intelligence, analytics, and low-code application development, solidifying its position as a leader in enterprise cloud solutions.
